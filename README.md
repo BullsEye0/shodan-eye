@@ -40,15 +40,15 @@ A Shodan API key can be found here: https://account.shodan.io/register
 
 ## A collection of search queries for Shodan is attached:
 Shodan Dorks ... The Internet of Sh*t
-* https://github.com/BullsEye0/shodan-eye/blob/master/Shodan_Dorks_The_Internet_of_Shit.txt
+* https://github.com/BullsEye0/shodan-eye/blob/master/Shodan_Dorks_The_Internet_of_Sh%2At.txt
 
 ****
 
-![Screenshot](img/ShodanEyeB.png)
+![Screenshot](images/ShodanEyeB.png)
 ****
-![Screenshot](img/ShodanEye2.png)
+![Screenshot](images/ShodanEye2.png)
 ****
-![Screenshot](img/ShodanEye3.png)
+![Screenshot](images/ShodanEye3.png)
 ****
 
 # Install Shodan Eye on Linux:
@@ -94,7 +94,7 @@ pip3 install -r requirements.txt
 
 # How to use Shodan Eye
 ```bash
-python3 shodan_eye.py
+python3 shodan-eye.py
 ```
 
 (You will be asked for a Shodan API key)
@@ -102,20 +102,31 @@ python3 shodan_eye.py
 Have fun ..! 😃
 ****
 
-# Contact with the coder
+## The book
+
+Shodan Eye is by Jolanda de Koff, the author of The Hacking Book: Think Like a Hacker. An Eye-Opening, Hands-On Guide to Ethical Hacking and Penetration Testing.
+
+<a href="https://link.amazon/B0eAVADTC"><img src="images/the-hacking-book.jpg" alt="The Hacking Book by Jolanda de Koff" width="260"></a>
+
+Get the book on Amazon: [link.amazon/B0eAVADTC](https://link.amazon/B0eAVADTC)
+(Paid Link)
+
+***
+
+# Contact the coder
 Social Networks - Connect
 
 * Website [HackingPassion.com](https://hackingpassion.com)
-
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
 
 * [linkedin](https://www.linkedin.com/in/jolandadekoff/)
 
 * [Youtube](https://www.youtube.com/@HackingPassion)
 
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
+* [Facebook Page](https://www.facebook.com/ethical.hack.group/)
 
 * [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
+
+* Email: [info@hackingpassion.com](mailto:info@hackingpassion.com)
 
 
 ***
@@ -146,8 +157,4 @@ HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
 I have developed Shodan Eye because I am passionate about this. 
 Donations are one of the many ways to support what I do.
 
-[Donate](https://hackingpassion.com/donate/)
-
-BAT: Use [Brave](https://brave.com/bul891) and donate on any of my web pages/profiles
-
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=R96YN2PUS8V8W)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/paypalme/hackingpassion)
